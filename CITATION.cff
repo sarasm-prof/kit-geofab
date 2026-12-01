@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo con estos datos."
+title: "KIT GeoFab: materiales de geometría, medida y proporcionalidad para 3.º de ESO"
+type: dataset
+authors:
+  - family-names: "Sánchez Martín"
+    given-names: "Sara"
+version: "1.0"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - educación matemática
+  - geometría
+  - fabricación digital
+  - diseño universal para el aprendizaje
+  - ESO
