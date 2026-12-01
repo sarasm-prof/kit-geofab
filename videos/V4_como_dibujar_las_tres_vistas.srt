@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:04,000
+Cómo dibujar las tres vistas.
+
+2
+00:00:04,000 --> 00:00:10,000
+Esta pieza está hecha con 8 policubos de 2 cm.
+
+3
+00:00:10,000 --> 00:00:18,000
+La miramos desde delante (alzado), desde arriba (planta) y desde la izquierda (perfil).
+
+4
+00:00:18,000 --> 00:00:24,000
+Alzado: lo que vemos de frente. Tiene forma de L.
+
+5
+00:00:24,000 --> 00:00:30,000
+Planta: desde arriba. Se dibuja debajo del alzado. La línea marca el cambio de altura.
+
+6
+00:00:30,000 --> 00:00:36,000
+Perfil izquierdo: desde la izquierda. Se dibuja a la derecha del alzado.
+
+7
+00:00:36,000 --> 00:00:44,000
+A escala 1:2 dibujamos la mitad, pero las cotas dicen la medida real: 6 y 4 cm.
+
+8
+00:00:44,000 --> 00:00:49,000
+Ahora dibuja las tres vistas de vuestro altavoz en la plantilla de M4.

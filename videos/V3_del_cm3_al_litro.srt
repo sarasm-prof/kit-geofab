@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:04,000
+Del centímetro cúbico al litro.
+
+2
+00:00:04,000 --> 00:00:10,000
+Un centímetro cúbico es un cubo de 1 cm de arista. Es como un terrón de azúcar pequeño.
+
+3
+00:00:10,000 --> 00:00:16,000
+Una capa de 10 por 10 cubitos tiene 100 cm³.
+
+4
+00:00:16,000 --> 00:00:25,000
+Apilamos capas: 10 capas de 100 cm³ hacen 1000 cm³.
+
+5
+00:00:25,000 --> 00:00:33,000
+Un cubo de 10 cm de arista tiene 1000 cm³, que es 1 dm³: cabe justo 1 litro.
+
+6
+00:00:33,000 --> 00:00:40,000
+Por eso 1 mililitro es lo mismo que 1 cm³.
+
+7
+00:00:40,000 --> 00:00:48,000
+Responde las dos preguntas en Moodle antes de la clase.

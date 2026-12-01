@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,000
+El desarrollo del cubo.
+
+2
+00:00:04,000 --> 00:00:09,000
+Un cubo tiene 6 caras cuadradas, 12 aristas y 8 vértices.
+
+3
+00:00:09,000 --> 00:00:17,000
+Si cortamos algunas aristas, el cubo se abre…
+
+4
+00:00:17,000 --> 00:00:23,000
+… y queda una figura plana: su desarrollo.
+
+5
+00:00:23,000 --> 00:00:31,000
+Al doblar el desarrollo por las aristas, vuelve a ser un cubo.
+
+6
+00:00:31,000 --> 00:00:37,000
+Hay 11 desarrollos distintos del cubo. ¿Cuántos encuentras tú?
