@@ -4,7 +4,7 @@ Materiales abiertos para trabajar geometría espacial, medida, proporcionalidad 
 
 Forma parte del Trabajo Fin de Máster *Programación didáctica anual de Matemáticas de 3.º de ESO en Andalucía: geometría, medida y proporcionalidad con el KIT GeoFab* (Máster de Profesorado, VIU, 2026-2027).
 
-**Versión 1.0** · diciembre de 2026.
+**Versión 1.1** · diciembre de 2026.
 
 ## Módulos
 
@@ -28,7 +28,18 @@ modelos-3d/stl/         27 piezas listas para laminar (milímetros)
 modelos-3d/openscad/    fuentes paramétricas para modificar medidas
 ```
 
-Pendiente de añadir: applets de GeoGebra (los publica la autora en su cuenta) y la grabación de la ventana LSE de los vídeos y del glosario signado, que se hará con el intérprete del centro. Las rúbricas están en el TFM.
+## Applets de GeoGebra
+
+Cuatro applets de elaboración propia acompañan a las fichas. Se abren en el navegador, sin instalar nada y sin crear cuenta. En clase se usan en los ordenadores del centro o proyectados en la pizarra digital.
+
+| Applet | Ficha | Para qué sirve | Enlace |
+| --- | --- | --- | --- |
+| Desarrollos GeoFab | F2 · ¿Cuánta cartulina necesito? | Ver cómo se despliega cada cuerpo y comprobar el área exacta | https://www.geogebra.org/m/wnzxh8e3 |
+| Prisma y pirámide | F3 · El misterio del 1/3 | Cambiar la base y la altura con deslizadores y comprobar que V(pirámide) = V(prisma)/3 | https://www.geogebra.org/m/wad7ak5v |
+| Razón de semejanza | F5 · Familias semejantes | Variar k y ver cómo cambian la longitud (k), el área (k²) y el volumen (k³) | https://www.geogebra.org/m/ny6rdxmc |
+| Movimientos | F9 · Teselas nazaríes | Aplicar traslaciones, giros y simetrías a una tesela y comprobar que cubre el plano | https://www.geogebra.org/m/eubscmqh |
+
+Pendiente de añadir: la grabación de la ventana LSE de los vídeos y del glosario signado, que se hará con el intérprete del centro. Las rúbricas están en el TFM.
 
 ## Medidas de referencia
 
@@ -83,4 +94,5 @@ Si quieres proponer una corrección o una mejora, abre una incidencia en la pest
 
 © 2026 Sara Sánchez Martín. Materiales publicados con licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Puedes copiarlos y adaptarlos citando la autoría, sin uso comercial y compartiendo las adaptaciones con la misma licencia.
 
-Para citar el KIT, usa los datos de `CITATION.cff`.
+Para citar el KIT, usa los datos de `CITATION.cff` o el DOI de Zenodo: https://doi.org/10.5281/zenodo.24731856
+
