@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: "Sánchez Martín"
     given-names: "Sara"
-version: "1.0"
+version: "1.1"
 license: CC-BY-NC-SA-4.0
 keywords:
   - educación matemática
